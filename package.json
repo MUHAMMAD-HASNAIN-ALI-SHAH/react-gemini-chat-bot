@@ -1,0 +1,51 @@
+{
+  "name": "react-gemini-chat-bot",
+  "version": "1.0.0",
+  "description": "Gemini-powered chatbot widget for React and Next.js apps.",
+  "main": "dist/index.umd.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite --config demo/vite.config.ts",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-dts": "^3.0.0"
+  },
+  "author": "Muhammad Hasnain Ali Shah",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "gemini",
+    "chatbot",
+    "widget",
+    "ai",
+    "component"
+  ],
+  "dependencies": {
+    "@google/genai": "^1.12.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "react-markdown": "^10.1.0",
+    "zustand": "^5.0.7"
+  }
+}
